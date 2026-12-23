@@ -25,6 +25,56 @@ Created using LLMs and AI technology
 
 BoreBridge is a lightweight add-in for Autodesk Fusion that lets you quickly and easily create bridges for unsupported bore holes, removing the need for support material and leading to cleaner 3D prints.
 
+## Installation
+
+BoreBridge runs directly within Autodesk Fusion and requires no additional software or dependencies.
+
+### Step 1 — Download BoreBridge
+
+Visit the [Releases page](https://github.com/mirzamakes/BoreBridge/releases/latest) and download the latest version of BoreBridge.
+
+Extract the ZIP file to a permanent location on your computer.
+
+Make sure the extracted BoreBridge folder contains the following:
+
+- `BoreBridge.py`
+- `BoreBridge.manifest`
+- `resources` folder
+
+### Step 2 — Add BoreBridge to Fusion
+
+1. Open Autodesk Fusion.
+2. Navigate to the **Design** workspace.
+3. Open the **Utilities** tab.
+4. Click **Scripts and Add-Ins**.
+5. Select the **Add-Ins** tab.
+6. Click the green **+** button or the option to add an existing add-in.
+7. Navigate to and select the extracted **BoreBridge** folder.
+
+### Step 3 — Run BoreBridge
+
+1. Select **BoreBridge** from the list of add-ins.
+2. Click **Run**.
+3. Optionally enable **Run on Startup** to automatically load BoreBridge whenever Fusion is launched.
+
+BoreBridge is now installed and ready to use.
+
+### Updating BoreBridge
+
+To update to a newer version:
+
+1. Stop BoreBridge from the Scripts and Add-Ins menu.
+2. Download and extract the latest release.
+3. Replace the existing BoreBridge files with the updated files.
+4. Run the add-in again.
+
+## Requirements
+
+- Autodesk Fusion
+- An active design containing suitable bore geometry
+- Your intended 3D printing layer height
+
+
 ## How it works
 
 ### Step 1 — Open your model
