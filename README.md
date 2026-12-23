@@ -21,25 +21,27 @@ A lightweight plugin for Autodesk Fusion that lets you quickly and easily create
 
 ## How it works
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="docs/1.png" width="100%">
-      <b>Step 1</b>
-    </td>
-    <td align="center">
-      <img src="docs/2.png" width="100%">
-      <b>Step 2</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="docs/3.png" width="100%">
-      <b>Step 3</b>
-    </td>
-    <td align="center">
-      <img src="docs/4.png" width="100%">
-      <b>Step 4</b>
-    </td>
-  </tr>
-</table>
+### Step 1
+
+<p align="center">
+  <img src="docs/1.png" width="100%">
+</p>
+
+### Step 2
+
+<p align="center">
+  <img src="docs/2.png" width="100%">
+</p>
+
+### Step 3
+
+<p align="center">
+  <img src="docs/3.png" width="100%">
+</p>
+
+### Step 4
+
+<p align="center">
+  <img src="docs/4.png" width="100%">
+</p>
+
