@@ -21,6 +21,8 @@ A lightweight plugin for Autodesk Fusion that lets you quickly and easily create
 
 Created using LLMs and AI technology
 
+Feature suggestions welcome! 
+
 ## About BoreBridge
 
 BoreBridge is a lightweight add-in for Autodesk Fusion that lets you quickly and easily create bridges for unsupported bore holes, removing the need for support material and leading to cleaner 3D prints.
