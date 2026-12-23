@@ -18,3 +18,28 @@
 
 # BoreBridge
 A lightweight plugin for Autodesk Fusion that lets you quickly and easily create bridges for unsupported bore holes, removing the need for support material and leading to cleaner 3D prints
+
+## How it works
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="docs/1.png" width="100%">
+      <b>Step 1</b>
+    </td>
+    <td align="center">
+      <img src="docs/2.png" width="100%">
+      <b>Step 2</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/3.png" width="100%">
+      <b>Step 3</b>
+    </td>
+    <td align="center">
+      <img src="docs/4.png" width="100%">
+      <b>Step 4</b>
+    </td>
+  </tr>
+</table>
