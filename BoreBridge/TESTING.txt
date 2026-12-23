@@ -1,0 +1,23 @@
+BOREBRIDGE 1.0.2 — Final acceptance checklist
+
+Use a copy of each model and save the original. Start with preview disabled.
+
+1. Root: two blocks, five conventional dimensions across two bodies.
+   Manual multi-select, selected-body scan, root scan, design scan should find expected counts.
+2. Nested: add a translated local component with a Z-axis bore. Scan entire design; root
+   mode must exclude it. Convert only that body. Verify no unintended cuts on its neighbors.
+   Repeat with a rotated component if the part is to be printed along its own local Z-axis.
+3. Safety: simple through-hole, external boss, narrow bore, already converted bore, shaft
+   too short, sideways bore and linked/repeated components must be skipped.
+4. Preview: turn on, add/remove a selection or change height, then Cancel. No permanent
+   geometry or timeline items should remain. Repeat, click OK, inspect cuts and Ctrl+Z.
+5. Auto scan: use both body and entire design, review highlights, change layer height,
+   deselect one face, and ensure only remaining compatible faces convert.
+6. Settings: perform a successful conversion at 0.28 mm. Reopen, restart Fusion, confirm
+   layer height and preview preference were remembered.
+7. Slice: orient larger opening down. Fixed matching initial and normal layer heights,
+   supports off. Inspect the slot-to-square-to-circle toolpaths; verify bolt fit with a test print.
+8. Failure: any unexpected geometry generation failure should abort the final command.
+   Inspect original timeline and geometry after the error.
+
+Actual Fusion runtime and physical print tests are required before public distribution.

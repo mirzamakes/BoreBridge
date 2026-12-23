@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "addin",
+  "id": "d22e289a-6860-47aa-b44c-69c0a9fb8252",
+  "author": "MM",
+  "description": {
+    "": "Convert multiple conventional counterbores into two-stage supportless FDM transitions."
+  },
+  "version": "1.0.2",
+  "runOnStartup": true,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}
